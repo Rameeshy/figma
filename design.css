@@ -55,8 +55,31 @@
 .hii{
   font-size: 3rem;
 }
-.mee{
-  
+/* ARROW - FINAL FIX */
+.btn-arrow-wrap{
+  position: relative;
+  display: inline-block;
+  padding-right: 65px;
+  padding-bottom: 0;
+}
+
+.hero-arrow{
+  position: absolute;
+  width: 55px;
+  right: 0;
+  top: 5px;
+}
+
+/* MOBILE PE */
+@media (max-width: 576px){
+  .hero-arrow{
+    width: 48px;
+    right: 0;
+    top: 8px;
+  }
+  .btn-arrow-wrap{
+    padding-right: 55px;
+  }
 }
 
 .circle-1{
